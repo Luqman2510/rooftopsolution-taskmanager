@@ -523,3 +523,4 @@ This project is part of a frontend assessment and is for evaluation purposes onl
 - Backend API provided as part of the assessment
 - Apple Design Guidelines for UI inspiration
 - React and TypeScript communities for excellent documentation
+# rooftopsolution-taskmanager

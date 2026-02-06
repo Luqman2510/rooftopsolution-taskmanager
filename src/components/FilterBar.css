@@ -1,0 +1,65 @@
+/* Filter Bar - Apple Segmented Control Style (Enhanced!) */
+.filter-bar {
+  display: inline-flex;
+  gap: 0;
+  padding: 4px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: var(--border-radius-md);
+  margin-bottom: 40px;
+  overflow-x: auto;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.filter-bar__button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  font-family: var(--font-family);
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+}
+
+.filter-bar__button:hover:not(.filter-bar__button--active) {
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.filter-bar__button--active {
+  background: white;
+  color: var(--color-text-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08);
+  font-weight: 700;
+  transform: scale(1.02);
+}
+
+.filter-bar__button__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 100px;
+  background: rgba(0, 0, 0, 0.1);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--color-text-secondary);
+  transition: all 0.25s ease;
+}
+
+.filter-bar__button--active .filter-bar__button__count {
+  background: linear-gradient(135deg, var(--color-todo) 0%, #0051d5 100%);
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 122, 255, 0.3);
+}
